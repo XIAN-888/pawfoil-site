@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fffaf0">
+  <meta name="description" content="Make a two-sided work badge from a photo. Pick one of 16 jobs, each with its own line, or write your own.">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
+  <title>Pawfoil · Help &amp; contact</title>
+  <link rel="icon" type="image/png" href="AppIcon.png">
+  <link rel="stylesheet" href="site.css">
+  <script defer src="copy.js"></script>
+  <script defer src="site.js"></script>
+</head>
+<body data-page="help">
+  <header class="shell top">
+    <a class="brand" href="./" data-route>
+      <img src="AppIcon.png" alt="" width="48" height="48">
+      <span data-key="brand">Pawfoil</span>
+    </a>
+    <nav>
+      <a data-route href="privacy/" data-key="privacy">Privacy</a>
+      <label class="picker" hidden>
+        <svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><path d="M2.8 12h18.4M12 2.5c5.2 4.8 5.2 14.2 0 19-5.2-4.8-5.2-14.2 0-19Z"/></svg>
+        <span id="chosen" aria-hidden="true">English</span>
+        <svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+        <span class="sr-only" data-key="language">Language</span>
+        <select id="language">
+          <option value="" data-key="auto">System default</option>
+          <option value="zh-Hans" lang="zh-Hans">简体中文</option>
+          <option value="zh-Hant" lang="zh-Hant">繁體中文</option>
+          <option value="en" lang="en">English</option>
+          <option value="ja" lang="ja">日本語</option>
+          <option value="ko" lang="ko">한국어</option>
+          <option value="de" lang="de">Deutsch</option>
+          <option value="fr" lang="fr">Français</option>
+          <option value="es" lang="es">Español</option>
+          <option value="pt-BR" lang="pt-BR">Português (Brasil)</option>
+        </select>
+      </label>
+    </nav>
+  </header>
+  <main>
+    <section class="hero shell" aria-labelledby="title">
+      <div class="lead">
+        <h1 id="title" data-key="hero">Give your pet a job.</h1>
+        <p data-key="intro">Make a two-sided work badge from a photo. Pick one of 16 jobs, each with its own line, or write your own.</p>
+        <div class="actions">
+          <a class="primary" href="#support"><span data-key="help">Help &amp; contact</span><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v16m-7-7 7 7 7-7"/></svg></a>
+          <span class="system">iPhone · iOS 17+</span>
+        </div>
+      </div>
+      <figure class="art">
+        <img class="badge" id="badge" hidden alt="" width="1000" height="1400" fetchpriority="high">
+        <noscript><img class="badge" src="badge-en.png" alt="A finished pet work badge made in Pawfoil." width="1000" height="1400"></noscript>
+        <svg viewBox="0 0 60 60" aria-hidden="true" class="spark"><path fill="currentColor" d="M30 0C34 25 35 26 60 30 35 34 34 35 30 60 26 35 25 34 0 30 25 26 26 25 30 0Z"/></svg><svg viewBox="0 0 60 60" aria-hidden="true" class="spark"><path fill="currentColor" d="M30 0C34 25 35 26 60 30 35 34 34 35 30 60 26 35 25 34 0 30 25 26 26 25 30 0Z"/></svg>
+      </figure>
+    </section>
+    <div class="sample">
+      <div class="shell example">
+        <img id="portrait" alt="" src="Cat.jpg" width="88" height="88">
+        <div aria-live="polite" aria-atomic="true" class="quote">
+          <strong id="role" data-key="catJob">Box Inspector</strong>
+          <p id="line" data-key="catQuote">I approved the box. You can return what came in it.</p>
+        </div>
+        <button type="button" id="swap" hidden><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 3v6h-6M3.5 21v-6h6"/><path d="M4 8a8.5 8.5 0 0 1 14.2-2.2L20.5 9M20 16a8.5 8.5 0 0 1-14.2 2.2L3.5 15"/></svg><span data-key="next">Next pet</span></button>
+      </div>
+    </div>
+    <section id="support" class="shell support" aria-labelledby="help-title">
+      <div class="contact">
+        <h2 id="help-title" data-key="help">Help &amp; contact</h2>
+        <p data-key="contact">Tell us what happened and which iOS version you use. No photo is needed.</p>
+        <a class="email" href="mailto:xiangguoxin520@icloud.com">xiangguoxin520@icloud.com<svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary><span data-key="qFree">What can I make for free?</span><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary>
+          <p data-key="aFree">Choose a photo with the system picker or try a sample. All 16 jobs and two styles are free. Save an editable badge on your iPhone, export the front, back or both together in HD, and use the iOS share sheet.</p>
+        </details>
+        <details>
+          <summary><span data-key="qEdit">How do I change the job or photo?</span><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary>
+          <p data-key="aEdit">Open a badge in “My badges” and choose a tool from the bottom bar. Use “Photo” to crop or replace the picture and the pencil icon to change the name, job title or quote. Choosing a role under “Job title” also replaces the quote. Adjust three values in “Skills” and choose a look in “Styles”. Tap the badge to flip it.</p>
+        </details>
+        <details>
+          <summary><span data-key="qPlus">What does Pawfoil Plus include?</span><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary>
+          <p data-key="aPlus">One purchase adds four styles, a silent 7-second flip video and a PDF for A4 or US Letter. Print at actual size for a 60 × 84 mm front and back. No subscription. Apple shows your local price before you buy.</p>
+        </details>
+        <details>
+          <summary><span data-key="qKeep">Will restoring Plus bring my badges back?</span><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary>
+          <p data-key="aKeep">If Plus is locked, use the Apple Account you bought it with. In Pawfoil, open “Settings” and tap “Restore purchase”. This restores Plus only. Badges stay on this iPhone and don’t sync between devices. Export copies before deleting the app or changing phones.</p>
+        </details>
+        <details>
+          <summary><span data-key="qPermission">What if I can’t save to Photos?</span><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary>
+          <p data-key="aPermission">Saving to Photos requires permission to add items. If you decline, you can still use Share or save to Files. You can change Photos access for Pawfoil in iPhone Settings.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+  <footer class="shell">
+    <span>© Pawfoil</span>
+    <a data-route href="privacy/" data-key="privacy">Privacy</a>
+  </footer>
+</body>
+</html>
